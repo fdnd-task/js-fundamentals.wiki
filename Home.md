@@ -19,7 +19,7 @@ In het derde semester ga je zelfstandig aan de slag met TypeScript, om je klaar 
 
 ## Semester 1
 
-Volg in het eerste semester lessen van [LearnProgramming.online](https://learnprogramming.online/). De eerste 55 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
+Volg in het eerste semester lessen van [LearnProgramming.online](https://learnprogramming.online/). De eerste 9 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
 
 Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcards en korte quizjes over bepaalde onderdelen. Je blijft de vragen terugkrijgen als je ze niet goed hebt en krijgt ook uitgelegd waarom iets wel goed of niet goed is. De cursus gebruikt JavaScript om programmeer concepten uit te leggen, wat goed aansluit bij onze opleiding en je alvast voorbereidt op Semester 2.
 
