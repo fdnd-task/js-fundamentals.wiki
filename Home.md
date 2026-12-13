@@ -19,13 +19,74 @@ In het derde semester ga je zelfstandig aan de slag met TypeScript, om je klaar 
 
 ## Semester 1
 
-Volg in het eerste semester lessen van [LearnProgramming.online](https://learnprogramming.online/). De eerste 9 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
-
-Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcards en korte quizjes over bepaalde onderdelen. Je blijft de vragen terugkrijgen als je ze niet goed hebt en krijgt ook uitgelegd waarom iets wel goed of niet goed is. De cursus gebruikt JavaScript om programmeer concepten uit te leggen, wat goed aansluit bij onze opleiding en je alvast voorbereidt op Semester 2.
+Leer zelfstandig de basis van programmeren en javascript. Dit kan je bijvoorbeeld doen met de online cursus learnProgramming, het (online) boek Eloquent JavaScript of Dynamic scripting with JavaScript van MDN.
 
 Hou in je I Love Web Learning Journal bij wat je zoal leert. Dit kun je ook gebruiken om iets terug te lezen en anderen uit te leggen hoe programmeren werkt. Bespreek je voortgang ook regelmatig met je mentoren en docenten.
 
 Probeer wat je hebt geleerd toe te passen in de leertaken in Sprint 5 en 6, met client-side micro-interacties en het driestappenplan dat we je aanleren. Noteer dan in de leertaak wat je hebt toegepast en verwijs naar je Learning Journal.
+
+### Dynamic scripting with JavaScript van MDN
+
+Op MDN heeft een uitgebreide _Learn web development_ met in de [Core learning modules][https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/) het onderdeel _Dynamic scripting with JavaScript_. 
+
+In de _learning module_ staan uitgebreide artikelen en voorbeelden over JavaScript zelf, variables, numbers and operators, strings, arrays waarna functions worden behandeld. 
+
+Wil jij javaScript leren op MDN? Lees dan per week een artikel en maak zelf kleine demootjes in je Learning Journal. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
+
+#### Planning Dynamic scripting with JavaScript van MDN
+**Sprint 5 week 1** - Storing the information you need — Variables
+
+**Sprint 5 week 2** - Basic math in JavaScript — numbers and operators
+
+**Sprint 5 week 3** - Handling text — strings in JavaScript, Useful string methods
+
+**Sprint 6 week 1** - Arrays
+
+**Sprint 6 week 2** - Making decisions in your code — conditionals, Looping code
+
+**Sprint 6 week 3** - Functions — reusable blocks of code
+
+
+
+
+### Eloquent JavaScript (4th edition - 2024)
+Hét boek waarmee we "allemaal" javascript hebben geleerd ... heet Eloquent JavaScript. Het bestaat al lang en behandelt hoofdstuk voor hoofdstuk de concepten van javaScript en programmeren in het algemeen. 
+
+Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk en maak zelf kleine demootjes in je Learning Journal. Je kan het boek hier lezen. https://eloquentjavascript.net
+
+#### Planning Eloquent JavaScript
+**Sprint 5 week 1** - Values, Types, and Operators
+
+**Sprint 5 week 2** - Program Structure
+
+**Sprint 5 week 3** - Functions
+
+**Sprint 6 week 1** - Data Structures: Objects and Arrays
+
+**Sprint 6 week 2** - Higher-order Functions
+
+**Sprint 6 week 3** - The Secret Life of Objects
+
+
+
+### LearnProgramming
+Volg in het eerste semester lessen van [LearnProgramming.online](https://learnprogramming.online/). De eerste 9 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
+
+Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcards en korte quizjes over bepaalde onderdelen. Je blijft de vragen terugkrijgen als je ze niet goed hebt en krijgt ook uitgelegd waarom iets wel goed of niet goed is. De cursus gebruikt JavaScript om programmeer concepten uit te leggen, wat goed aansluit bij onze opleiding en je alvast voorbereidt op Semester 2.
+
+#### Planning
+**Sprint 5 week 1** - Introduction (Variables), Basic Operations, Basic Functions, Basic Functions II, Project I
+
+**Sprint 5 week 2** - Strings, Console.log, Strings II, Project II
+
+**Sprint 5 week 3** - Booleans, Comparisons, if conditions, write your own conditions, Project III
+
+**Sprint 6 week 1** - Function body, Function body II, Project IV
+
+**Sprint 6 week 2** - Naming conventions, Parameter confusion, write your own function I & II, Write functions with if conditions, Project V
+
+**Sprint 6 week 3** - Expression, undefined, Implicit return, Conditional function call I & II, Project VI
+
 
 
 ## Semester 2
