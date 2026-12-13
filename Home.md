@@ -34,17 +34,12 @@ In de _learning module_ staan uitgebreide artikelen en voorbeelden over JavaScri
 Wil jij javaScript leren op MDN? Lees dan per week een artikel en maak zelf kleine demootjes in je Learning Journal. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
 
 #### Planning Dynamic scripting with JavaScript van MDN
-**Sprint 5 week 1** - Storing the information you need — Variables
-
-**Sprint 5 week 2** - Basic math in JavaScript — numbers and operators
-
-**Sprint 5 week 3** - Handling text — strings in JavaScript, Useful string methods
-
-**Sprint 6 week 1** - Arrays
-
-**Sprint 6 week 2** - Making decisions in your code — conditionals, Looping code
-
-**Sprint 6 week 3** - Functions — reusable blocks of code
+**Sprint 5 week 1** - Storing the information you need — Variables   
+**Sprint 5 week 2** - Basic math in JavaScript — numbers and operators   
+**Sprint 5 week 3** - Handling text — strings in JavaScript, Useful string methods   
+**Sprint 6 week 1** - Arrays   
+**Sprint 6 week 2** - Making decisions in your code — conditionals, Looping code   
+**Sprint 6 week 3** - Functions — reusable blocks of code   
 
 
 
@@ -55,17 +50,12 @@ Hét boek waarmee we "allemaal" javascript hebben geleerd ... heet Eloquent Java
 Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk en maak zelf kleine demootjes in je Learning Journal. Je kan het boek hier lezen. https://eloquentjavascript.net
 
 #### Planning Eloquent JavaScript
-**Sprint 5 week 1** - Values, Types, and Operators
-
-**Sprint 5 week 2** - Program Structure
-
-**Sprint 5 week 3** - Functions
-
-**Sprint 6 week 1** - Data Structures: Objects and Arrays
-
-**Sprint 6 week 2** - Higher-order Functions
-
-**Sprint 6 week 3** - The Secret Life of Objects
+**Sprint 5 week 1** - Values, Types, and Operators   
+**Sprint 5 week 2** - Program Structure   
+**Sprint 5 week 3** - Functions   
+**Sprint 6 week 1** - Data Structures: Objects and Arrays   
+**Sprint 6 week 2** - Higher-order Functions   
+**Sprint 6 week 3** - The Secret Life of Objects   
 
 
 
@@ -77,17 +67,12 @@ Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcard
 De cursus gebruikt JavaScript om programmeer concepten uit te leggen. https://learnprogramming.online/
 
 #### Planning LearnProgramming
-**Sprint 5 week 1** - Introduction (Variables), Basic Operations, Basic Functions, Basic Functions II, Project I
-
-**Sprint 5 week 2** - Strings, Console.log, Strings II, Project II
-
-**Sprint 5 week 3** - Booleans, Comparisons, if conditions, write your own conditions, Project III
-
-**Sprint 6 week 1** - Function body, Function body II, Project IV
-
-**Sprint 6 week 2** - Naming conventions, Parameter confusion, write your own function I & II, Write functions with if conditions, Project V
-
-**Sprint 6 week 3** - Expression, undefined, Implicit return, Conditional function call I & II, Project VI
+**Sprint 5 week 1** - Introduction (Variables), Basic Operations, Basic Functions, Basic Functions II, Project I   
+**Sprint 5 week 2** - Strings, Console.log, Strings II, Project II   
+**Sprint 5 week 3** - Booleans, Comparisons, if conditions, write your own conditions, Project III   
+**Sprint 6 week 1** - Function body, Function body II, Project IV   
+**Sprint 6 week 2** - Naming conventions, Parameter confusion, write your own function I & II, Write functions with if conditions, Project V   
+**Sprint 6 week 3** - Expression, undefined, Implicit return, Conditional function call I & II, Project VI   
 
 
 
