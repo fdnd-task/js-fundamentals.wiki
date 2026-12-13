@@ -31,15 +31,16 @@ Op MDN heeft een uitgebreide _Learn web development_ met in de [Core learning mo
 
 In de _learning module_ staan uitgebreide artikelen en voorbeelden over JavaScript zelf, variables, numbers and operators, strings, arrays waarna functions worden behandeld. 
 
-Wil jij javaScript leren op MDN? Lees dan per week een artikel en maak zelf kleine demootjes in je Learning Journal. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
+Wil jij javaScript leren op MDN? Lees dan per week een artikel, maak aantekeningen en doe de test-your-skills per onderwerp. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
 
 #### Planning Dynamic scripting with JavaScript van MDN
-**Sprint 5 week 1** - Storing the information you need — Variables   
-**Sprint 5 week 2** - Basic math in JavaScript — numbers and operators   
-**Sprint 5 week 3** - Handling text — strings in JavaScript, Useful string methods   
-**Sprint 6 week 1** - Arrays   
-**Sprint 6 week 2** - Making decisions in your code — conditionals, Looping code   
-**Sprint 6 week 3** - Functions — reusable blocks of code   
+**Sprint 5 week 1** - Storing the information you need — Variables + Test your skills: Variables   
+**Sprint 5 week 2** - Basic math in JavaScript — numbers and operators + Test your skills: Math   
+**Sprint 5 week 3** - Handling text — strings in JavaScript, Useful string methods = Test your skills: Strings   
+**Sprint 6 week 1** - Arrays + Test your skills: Arrays   
+**Sprint 6 week 2** - Making decisions in your code — conditionals + Test your skills: Conditionals   
+**Sprint 6 week 3** - Looping code + Test your skills: Loops   
+Daarna: verder met Functions   
 
 
 
@@ -47,7 +48,7 @@ Wil jij javaScript leren op MDN? Lees dan per week een artikel en maak zelf klei
 ### Eloquent JavaScript (4th edition - 2024)
 Hét boek waarmee we "allemaal" javascript hebben geleerd ... heet Eloquent JavaScript. Het bestaat al lang en behandelt hoofdstuk voor hoofdstuk de concepten van javaScript en programmeren in het algemeen. 
 
-Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk en maak zelf kleine demootjes in je Learning Journal. Je kan het boek hier lezen. https://eloquentjavascript.net
+Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk, speel met de _code snippets_ en maak zelf kleine demootjes in je Learning Journal. Je kan het boek hier lezen: https://eloquentjavascript.net
 
 #### Planning Eloquent JavaScript
 **Sprint 5 week 1** - Values, Types, and Operators   
