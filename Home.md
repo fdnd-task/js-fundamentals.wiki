@@ -70,11 +70,13 @@ Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk en m
 
 
 ### LearnProgramming
-Volg in het eerste semester lessen van [LearnProgramming.online](https://learnprogramming.online/). De eerste 9 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
+Volg in het eerste semester lessen van LearnProgramming.online. De eerste 9 lessen zijn gratis, en er is studentenkorting voor als je meer lessen wilt volgen. We raden je aan hierin te investeren, maar dit is aan jou.
 
-Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcards en korte quizjes over bepaalde onderdelen. Je blijft de vragen terugkrijgen als je ze niet goed hebt en krijgt ook uitgelegd waarom iets wel goed of niet goed is. De cursus gebruikt JavaScript om programmeer concepten uit te leggen, wat goed aansluit bij onze opleiding en je alvast voorbereidt op Semester 2.
+Je kan op verschillende niveaus oefeningen doen. Je krijgt oefeningen, flashcards en korte quizjes over bepaalde onderdelen. Je blijft de vragen terugkrijgen als je ze niet goed hebt en krijgt ook uitgelegd waarom iets wel goed of niet goed is. 
 
-#### Planning
+De cursus gebruikt JavaScript om programmeer concepten uit te leggen. https://learnprogramming.online/
+
+#### Planning LearnProgramming
 **Sprint 5 week 1** - Introduction (Variables), Basic Operations, Basic Functions, Basic Functions II, Project I
 
 **Sprint 5 week 2** - Strings, Console.log, Strings II, Project II
