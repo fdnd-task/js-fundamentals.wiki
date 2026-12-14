@@ -12,14 +12,14 @@ Dit is een deeltaak die je individueel uitvoert.
 
 ## Doel van deze opdracht
 
-Je leert zelfstandig de fundamentals van Programmeren in het algemeen en JavaScript, om te gebruiken in de leertaken.
+Je leert zelfstandig de fundamentals van programmeren in het algemeen en JavaScript, om te gebruiken in de leertaken.
 
 In het derde semester ga je zelfstandig aan de slag met TypeScript, om je klaar te maken voor een stage en het bedrijfsleven. Veel frameworks en tools maken gebruik van TypeScript, een programmeertaal die gebaseerd is op JavaScript.
 
 
 ## Semester 1
 
-Leer zelfstandig de basis van programmeren en javascript. Dit kan je bijvoorbeeld doen met de online cursus learnProgramming, het (online) boek Eloquent JavaScript of Dynamic scripting with JavaScript van MDN.
+Leer zelfstandig de basis van programmeren en JavaScript. Dit kan je bijvoorbeeld doen met de online cursus learnProgramming, het (online) boek Eloquent JavaScript of Dynamic scripting with JavaScript van MDN. Op vrijdag bespreken we de verschillende onderwerpen tijdens de Code & Design Review.
 
 Hou in je I Love Web Learning Journal bij wat je zoal leert. Dit kun je ook gebruiken om iets terug te lezen en anderen uit te leggen hoe programmeren werkt. Bespreek je voortgang ook regelmatig met je mentoren en docenten.
 
@@ -27,9 +27,9 @@ Probeer wat je hebt geleerd toe te passen in de leertaken in Sprint 5 en 6, met 
 
 ### Dynamic scripting with JavaScript van MDN
 
-Op MDN heeft een uitgebreide _Learn web development_ met in de [Core learning modules][https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/) het onderdeel _Dynamic scripting with JavaScript_. 
+MDN heeft een uitgebreide _Learn web development_ met in de [Core learning modules](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/) het onderdeel _Dynamic scripting with JavaScript_. 
 
-In de _learning module_ staan uitgebreide artikelen en voorbeelden over JavaScript zelf, variables, numbers and operators, strings, arrays waarna functions worden behandeld. 
+In de _Dynamic scripting with JavaScript_ staan uitgebreide artikelen en voorbeelden over JavaScript, variables, numbers and operators, strings, arrays waarna functions worden behandeld. 
 
 Wil jij javaScript leren op MDN? Lees dan per week een artikel, maak aantekeningen en doe de test-your-skills per onderwerp. https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting
 
@@ -46,7 +46,7 @@ Daarna: verder met Functions
 
 
 ### Eloquent JavaScript (4th edition - 2024)
-Hét boek waarmee we "allemaal" javascript hebben geleerd ... heet Eloquent JavaScript. Het bestaat al lang en behandelt hoofdstuk voor hoofdstuk de concepten van javaScript en programmeren in het algemeen. 
+Hét boek waarmee we "allemaal" JavaScript hebben geleerd ... Eloquent JavaScript. Het behandelt hoofdstuk voor hoofdstuk de concepten van JavaScript en programmeren in het algemeen. 
 
 Als je dit (online) boek wil gebruiken, behandel dan per week een hoofdstuk, speel met de _code snippets_ en maak zelf kleine demootjes in je Learning Journal. Je kan het boek hier lezen: https://eloquentjavascript.net
 
